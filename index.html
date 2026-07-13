@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title id="meta-title" data-i18n="metaTitle">مطعم الحوت للمأكولات البحرية | أفضل مطعم سمك في السعودية</title>
+    <meta name="description" id="meta-description" content="تذوق المأكولات البحرية الطازجة والتقليدية من الخليج العربي في مطعم الحوت. فروعنا في الرياض وجدة، المملكة العربية السعودية. احجز طاولتك الآن واستمتع بتجربة طعام فاخرة.">
+    <meta name="keywords" content="Best seafood in Saudi Arabia, مطعم سمك, Fresh seafood Riyadh/Jeddah, Alhout Seafood, ثمار البحر الرياض, مطعم سمك جدة">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Alhout for Seafood | Premium Arabian Gulf Culinary Destination">
+    <meta property="og:description" content="Savor fresh daily catches and traditional Arabian Gulf seafood dishes in Riyadh and Jeddah.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://alhoutseafood.com">
+    
+    <!-- Leaflet.js Mapping Library (CDN) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- JSON-LD Local SEO Restaurant Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Alhout for Seafood / مطعم الحوت للمأكولات البحرية",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=800",
+      "@id": "https://alhoutseafood.com",
+      "url": "https://alhoutseafood.com",
+      "telephone": "+966570078236",
+      "priceRange": "$$$$",
+      "servesCuisine": "Seafood, Middle Eastern, Arabian Gulf",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Olaya Main Street",
+        "addressLocality": "Riyadh",
+        "addressRegion": "Riyadh Province",
+        "postalCode": "12211",
+        "addressCountry": "SA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 24.7089,
+        "longitude": 46.6749
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "12:00",
+          "closes": "00:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/alhout.seafood",
+        "https://tiktok.com/@alhout.seafood"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Main Client-Facing Website Wrapper -->
+    <div id="main-site-content">
+        
+        <!-- Header -->
+        <header>
+            <div class="container header-container">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-fish-fins"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title" data-i18n="logoTitle">مطعم الحوت</span>
+                        <span class="logo-subtitle" data-i18n="logoSubtitle">ALHOUT SEAFOOD</span>
+                    </div>
+                </a>
+                
+                <nav id="nav-menu">
+                    <ul>
+                        <li class="active"><a href="#" data-i18n="navHome">الرئيسية</a></li>
+                        <li><a href="#services" data-i18n="navServices">خدماتنا</a></li>
+                        <li><a href="#menu" data-i18n="navMenu">القائمة</a></li>
+                        <li><a href="#gallery" data-i18n="navGallery">المعرض</a></li>
+                        <li><a href="#about" data-i18n="navAbout">من نحن</a></li>
+                        <li><a href="#contact" data-i18n="navContact">احجز طاولتك</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="lang-toggle" id="lang-toggle-btn" onclick="window.App.toggleLanguage()">
+                        <i class="fa-solid fa-globe"></i> English
+                    </button>
+                    
+                    <button class="burger-menu" id="burger-menu-btn" aria-label="Toggle Navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section with Simulated Video Hero Background -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-bg-carousel">
+                <div class="hero-bg-slide active" style="background-image: linear-gradient(rgba(0, 43, 91, 0.6), rgba(0, 43, 91, 0.85)), url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=1920');"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge" data-i18n="heroBadge"><i class="fa-solid fa-anchor"></i> مذاق البحر الأصيل في المملكة</span>
+                    <h1 class="hero-title" data-i18n="heroTitle">عراقة المأكولات البحرية الشرقية بنكهة الخليج العربي الفاخرة</h1>
+                    <p class="hero-subtitle" data-i18n="heroSubtitle">نستقبل يومياً أشهى الأسماك الطازجة لنطهوها بشغف وتوابل تقليدية تعكس أصالة الضيافة السعودية والخليجية الفاخرة.</p>
+                    <div class="hero-ctas">
+                        <button class="btn btn-accent trigger-modal-btn" data-i18n="heroCTA1">
+                            <i class="fa-solid fa-calendar-check"></i> احجز طاولتك / Book a Table
+                        </button>
+                        <a href="#menu" class="btn btn-secondary" data-i18n="heroCTA2">
+                            <i class="fa-solid fa-utensils"></i> عرض القائمة / View Menu
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <span data-i18n="heroScroll">اسحب للأسفل</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-padding" id="services">
+            <div class="container">
+                <div class="text-center section-header">
+                    <span class="badge" data-i18n="servicesBadge">خدماتنا المتميزة</span>
+                    <h2 class="section-title" data-i18n="servicesTitle">بوابتك لتجربة بحرية ملكية</h2>
+                    <div class="accent-line"></div>
+                    <p class="section-subtitle" data-i18n="servicesSubtitle">نحن نقدم باقة من الخدمات الراقية لنجعل من زيارتك تجربة لا تُنسى في كل مناسبة.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Fresh Catch -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-fish"></i>
+                        </div>
+                        <h3 class="service-title" data-i18n="srvTitle1">صيد اليوم الطازج</h3>
+                        <p class="service-desc" data-i18n="srvDesc1">نستقبل يومياً تشكيلة من ثمار البحر والأسماك الطازجة من شباك الصيادين مباشرة لتختارها بنفسك وتحدد طريقة طهيها.</p>
+                    </div>
+                    
+                    <!-- Service 2: Signature Platters -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-plate-wheat"></i>
+                        </div>
+                        <h3 class="service-title" data-i18n="srvTitle2">أطباقنا المشوية والمقلية المميزة</h3>
+                        <p class="service-desc" data-i18n="srvDesc2">وصفات حصرية وتوابل سرية نتبل بها الهامور، الكنعد، والروبيان الفاخر لتشوى على الفحم أو تقلى حتى القرمشة الذهبية.</p>
+                    </div>
+                    
+                    <!-- Service 3: Catering -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3 class="service-title" data-i18n="srvTitle3">ضيافة الحفلات والولائم العائلية</h3>
+                        <p class="service-desc" data-i18n="srvDesc3">نصنع ولائم بحرية ضخمة تليق بضيوفك ومناسباتك الخاصة بتقديم استثنائي يُبهر الحاضرين ويسعد العائلة.</p>
+                    </div>
+                    
+                    <!-- Service 4: VIP Dining -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <h3 class="service-title" data-i18n="srvTitle4">جلسات كبار الشخصيات والخصوصية</h3>
+                        <p class="service-desc" data-i18n="srvDesc4">استمتع بتناول طعامك في غرف خاصة مجهزة بالكامل ومصممة بأناقة لتوفير أقصى درجات الخصوصية والرفاهية لعائلتك وأصدقائك.</p>
+                    </div>
+                    
+                    <!-- Service 5: Daily Promotions -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <h3 class="service-title" data-i18n="srvTitle5">العروض والخصومات اليومية</h3>
+                        <p class="service-desc" data-i18n="srvDesc5">اكتشف عروضنا الحصرية ووجبات الغداء المميزة خلال أيام الأسبوع المصممة بعناية لتجربة غداء فاخرة وبأسعار خاصة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section (Interactive, Categorized digital menu with high-res imagery) -->
+        <section class="section-padding section-menu" id="menu">
+            <div class="container">
+                <div class="text-center section-header">
+                    <span class="badge" data-i18n="menuBadge">قائمتنا الفاخرة</span>
+                    <h2 class="section-title" data-i18n="menuTitle">استكشف روائع المطبخ البحري</h2>
+                    <div class="accent-line"></div>
+                </div>
+                
+                <!-- Menu Tabs -->
+                <div class="menu-tabs">
+                    <button class="menu-tab-btn active" data-category="catch" data-i18n="tabCatch">صيد اليوم / Fresh Catch</button>
+                    <button class="menu-tab-btn" data-category="signature" data-i18n="tabSignature">أطباق مميزة / Signatures</button>
+                    <button class="menu-tab-btn" data-category="soups" data-i18n="tabSoups">الشوربات والسلطات / Soups</button>
+                    <button class="menu-tab-btn" data-category="desserts" data-i18n="tabDesserts">الحلويات والمشروبات / Desserts</button>
+                </div>
+                
+                <!-- Menu Grid -->
+                <div class="menu-grid" id="menu-items-container">
+                    <!-- JavaScript will load and switch items dynamic styling -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section-padding" id="gallery">
+            <div class="container">
+                <div class="text-center section-header">
+                    <span class="badge" data-i18n="galleryBadge">معرض الصور</span>
+                    <h2 class="section-title" data-i18n="galleryTitle">أجواء وتفاصيل مفعمة بالفخامة</h2>
+                    <div class="accent-line"></div>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600" alt="Alhout VIP Room" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap1">غرف الخصوصية لكبار الشخصيات</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=600" alt="Fresh Sea Bream on Charcoal" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap2">الشواء على الطريقة التقليدية</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&q=80&w=600" alt="Traditional Arabian Gulf Platter" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap3">المجولب والرز المتبل المميز</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1534080391025-09795d197a5b?auto=format&fit=crop&q=80&w=600" alt="Fresh Lobsters on Ice" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap4">تشكيلة ثمار البحر الطازجة يومياً</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&q=80&w=600" alt="Premium Dining Lounge" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap5">صالة الضيافة الرئيسية الفخمة</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=600" alt="Alhout Signature Platter" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span data-i18n="galCap6">روبيان جامبو مع التوابل الشرقية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="section-padding section-about" id="about">
+            <div class="container about-grid">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1534080391025-09795d197a5b?auto=format&fit=crop&q=80&w=800" alt="Seafood Selection Sourcing" class="about-img-main">
+                    <div class="experience-badge">
+                        <span class="exp-num">15+</span>
+                        <span class="exp-text" data-i18n="aboutExp">عاماً من التميز والريادة</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="badge" data-i18n="aboutBadge">قصتنا وعراقتنا</span>
+                    <h2 class="section-title text-start" data-i18n="aboutTitle">قصة شغف بالبحر وتراث الخليج الأصيل</h2>
+                    <div class="accent-line text-start"></div>
+                    <p class="about-text" data-i18n="aboutText1">تأسس مطعم الحوت ليكون الوجهة الأولى والمنارة الفاخرة لعشاق المأكولات البحرية في المملكة العربية السعودية. نبدأ فجر كل يوم باختيار صيد الخليج العربي والبحر الأحمر، لننقله مباشرة إلى مطابخنا في الرياض وجدة، حيث يجتمع خبراء الطهي لتحويل الصيد إلى لوحات فنية بمذاق ساحر لا ينسى.</p>
+                    <p class="about-text" data-i18n="aboutText2">نحن نلتزم بالمعايير الفائقة للجودة والاستدامة، لنقدم لضيوفنا تجارب طعام استثنائية، تجمع بين الجلسات العربية والخليجية الفخمة وبين دفء الضيافة والخصوصية التامة.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span data-i18n="feat1">أسماك طازجة 100% يومياً</span>
+                        </div>
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span data-i18n="feat2">خصوصية كاملة للعائلات والمناسبات</span>
+                        </div>
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span data-i18n="feat3">طهاة محترفون بخبرة عالمية</span>
+                        </div>
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span data-i18n="feat4">فروع متعددة تخدم الرياض وجدة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Lead Capture Section (Dedicated full-width section above footer) -->
+        <section class="section-padding section-booking" id="contact">
+            <div class="container">
+                <div class="booking-card-wrapper">
+                    <div class="booking-info-panel">
+                        <h3 data-i18n="bookPanelTitle">احجز طاولتك الفاخرة اليوم</h3>
+                        <p data-i18n="bookPanelDesc">نسعد باستقبال حجوزاتكم لتقديم تجربة طعام استثنائية. يرجى ملء استمارة الحجز وسيتواصل معكم مسؤول الحجوزات لتأكيد الموعد فوراً.</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label" data-i18n="detPhone">رقم الحجز الموحد</span>
+                                    <a href="tel:+966570078236" class="detail-value">+966 57 007 8236</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label" data-i18n="detEmail">البريد الإلكتروني الرسمي</span>
+                                    <a href="mailto:info@alhoutseafood.com" class="detail-value">info@alhoutseafood.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label" data-i18n="detHours">ساعات العمل الرسمية</span>
+                                    <span class="detail-value" data-i18n="detHoursVal">من 12:00 ظهراً حتى 12:00 منتصف الليل</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links-wrapper">
+                            <span data-i18n="followUs">تابعونا على منصاتنا</span>
+                            <div class="social-icons">
+                                <a href="https://instagram.com/alhout.seafood" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://tiktok.com/@alhout.seafood" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form-panel">
+                        <form id="section-booking-form" novalidate>
+                            <!-- Honeypot for Spam Protection -->
+                            <div style="display:none;">
+                                <input type="text" id="sec-honeypot" name="honeypot" tabindex="-1" autocomplete="off">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="sec-name" data-i18n="formName">الاسم الكامل *</label>
+                                <input type="text" id="sec-name" class="form-control" placeholder="أدخل اسمك الكريم" required>
+                                <span class="field-error" id="err-sec-name"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="sec-phone" data-i18n="formPhone">رقم الجوال * (+966)</label>
+                                <div class="phone-input-wrapper">
+                                    <span class="phone-prefix">+966</span>
+                                    <input type="tel" id="sec-phone" class="form-control phone-control" placeholder="5xxxxxxxx" required>
+                                </div>
+                                <span class="field-error" id="err-sec-phone"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="sec-email" data-i18n="formEmail">البريد الإلكتروني (اختياري)</label>
+                                <input type="email" id="sec-email" class="form-control" placeholder="name@domain.com">
+                                <span class="field-error" id="err-sec-email"></span>
+                            </div>
+                            
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label" for="sec-branch" data-i18n="formBranch">فرع المطعم المفضل *</label>
+                                    <select id="sec-branch" class="form-control" required>
+                                        <option value="" disabled selected data-i18n="formSelectBranch">-- اختر الفرع --</option>
+                                        <option value="Riyadh - Olaya" data-i18n="brRiyadh">الرياض - شارع العليا</option>
+                                        <option value="Jeddah - Corniche" data-i18n="brJeddah">جدة - الكورنيش</option>
+                                    </select>
+                                    <span class="field-error" id="err-sec-branch"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="sec-city" data-i18n="formCityArea">المنطقة / الحي *</label>
+                                    <input type="text" id="sec-city" class="form-control" placeholder="مثال: العليا، الحمراء" required>
+                                    <span class="field-error" id="err-sec-city"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="sec-datetime" data-i18n="formDateTime">تاريخ ووقت الحجز *</label>
+                                <input type="datetime-local" id="sec-datetime" class="form-control" required>
+                                <span class="field-error" id="err-sec-datetime"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="sec-message" data-i18n="formMessage">طلبات خاصة / ملاحظات (اختياري)</label>
+                                <textarea id="sec-message" class="form-control" rows="3" placeholder="مثال: طاولة عائلية بجانب النافذة، كرسي أطفال..."></textarea>
+                            </div>
+                            
+                            <div id="sec-form-rate-error" class="rate-limit-error" style="display:none;"></div>
+                            
+                            <button type="submit" class="btn btn-accent btn-full" id="sec-submit-btn">
+                                <span data-i18n="formSubmitBtn">احجز طاولتك الآن</span>
+                            </button>
+                        </form>
+                        
+                        <!-- Form Success Box -->
+                        <div id="sec-success-box" class="form-success-box" style="display: none;">
+                            <svg class="success-icon" viewBox="0 0 52 52">
+                                <circle cx="26" cy="26" r="25" fill="none"/>
+                                <path d="M14 27 l8 8 l16 -16" />
+                            </svg>
+                            <h3 data-i18n="successTitle">تم إرسال طلب الحجز بنجاح</h3>
+                            <p data-i18n="successDesc">سيتواصل معك فريق الحجز الهاتفي فوراً لتأكيد الحجز وتثبيته.</p>
+                            <a href="https://wa.me/966570078236?text=Hello%20Alhout%20for%20Seafood%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20booking%2Fcatering." target="_blank" class="btn btn-whatsapp btn-full" style="margin-top: 20px;">
+                                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="successWABtn">تأكيد سريع عبر واتساب</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Google Maps Section (Full-width interactive map showing the restaurant location) -->
+        <section class="map-section">
+            <div id="map"></div>
+            <div class="map-directions-btn-overlay">
+                <a href="https://maps.google.com/?q=24.7089,46.6749" target="_blank" class="btn btn-accent" id="map-directions-link">
+                    <i class="fa-solid fa-map-location-dot"></i> <span data-i18n="getDirections">احصل على الاتجاهات / Get Directions</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-grid">
+                <div class="footer-about">
+                    <div class="logo logo-footer">
+                        <div class="logo-icon"><i class="fa-solid fa-fish-fins"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-title text-light" data-i18n="logoTitle">مطعم الحوت</span>
+                            <span class="logo-subtitle text-muted" data-i18n="logoSubtitle">ALHOUT SEAFOOD</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc" data-i18n="footerDesc">مطعم الحوت للمأكولات البحرية هو الخيار الأمثل والوجهة الفاخرة للاستمتاع بكنوز الخليج العربي البحرية بأرقى المعايير ومستويات الضيافة.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footLinksTitle">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="navHome">الرئيسية</a></li>
+                        <li><a href="#services" data-i18n="navServices">خدماتنا</a></li>
+                        <li><a href="#menu" data-i18n="navMenu">القائمة</a></li>
+                        <li><a href="#gallery" data-i18n="navGallery">المعرض</a></li>
+                        <li><a href="#about" data-i18n="navAbout">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-branches">
+                    <h4 data-i18n="footBranchTitle">فروعنا</h4>
+                    <ul>
+                        <li>
+                            <strong data-i18n="brRiyadhTitle">فرع العليا - الرياض</strong>
+                            <p data-i18n="brRiyadhDesc">شارع العليا العام، مقابل برج الفيصلية</p>
+                        </li>
+                        <li>
+                            <strong data-i18n="brJeddahTitle">فرع الكورنيش - جدة</strong>
+                            <p data-i18n="brJeddahDesc">طريق الكورنيش الشمالي، حي الحمراء</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="container footer-bottom-container">
+                    <p class="copyright">&copy; 2026 <span data-i18n="copyText">مطعم الحوت للمأكولات البحرية. جميع الحقوق محفوظة.</span></p>
+                    <a href="#admin" class="admin-link-footer"><i class="fa-solid fa-user-shield"></i> بوابة الإدارة / Admin Portal</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Mobile fixed bottom navigation bar (Mobile-first persistent bottom nav) -->
+        <div class="mobile-bottom-navbar">
+            <a href="#menu" class="mobile-nav-item">
+                <i class="fa-solid fa-utensils"></i>
+                <span data-i18n="mbarMenu">القائمة</span>
+            </a>
+            <a href="tel:+966570078236" class="mobile-nav-item">
+                <i class="fa-solid fa-phone"></i>
+                <span data-i18n="mbarCall">اتصل بنا</span>
+            </a>
+            <a href="https://wa.me/966570078236?text=Hello%20Alhout%20for%20Seafood%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20booking%2Fcatering." target="_blank" class="mobile-nav-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span data-i18n="mbarWhatsApp">واتساب</span>
+            </a>
+            <button class="mobile-nav-item mobile-nav-item-reserve trigger-modal-btn" style="border: none; cursor: pointer;">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span data-i18n="mbarBook">احجز الآن</span>
+            </button>
+        </div>
+
+        <!-- Floating WhatsApp button (bottom right) -->
+        <a href="https://wa.me/966570078236?text=Hello%20Alhout%20for%20Seafood%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20booking%2Fcatering." target="_blank" class="floating-whatsapp-btn" id="whatsapp-float-btn" aria-label="WhatsApp Us">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <!-- Table Reservation Modal (Primary CTA Modal Trigger) -->
+        <div class="modal-overlay" id="booking-modal">
+            <div class="modal-content-wrapper">
+                <button class="modal-close-btn" id="close-modal-btn"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-header-text">
+                    <h3 data-i18n="modalTitle">حجز طاولة سريع</h3>
+                    <p data-i18n="modalSubtitle">أدخل تفاصيل حجزك وسيقوم موظف الاستقبال لدينا بالتحقق والتثبيت.</p>
+                </div>
+                
+                <form id="modal-booking-form" novalidate>
+                    <!-- Honeypot -->
+                    <div style="display:none;">
+                        <input type="text" id="modal-honeypot" name="honeypot" tabindex="-1" autocomplete="off">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="modal-name" data-i18n="formName">الاسم الكامل *</label>
+                        <input type="text" id="modal-name" class="form-control" placeholder="أدخل اسمك الكريم" required>
+                        <span class="field-error" id="err-modal-name"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="modal-phone" data-i18n="formPhone">رقم الجوال * (+966)</label>
+                        <div class="phone-input-wrapper">
+                            <span class="phone-prefix">+966</span>
+                            <input type="tel" id="modal-phone" class="form-control phone-control" placeholder="5xxxxxxxx" required>
+                        </div>
+                        <span class="field-error" id="err-modal-phone"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="modal-email" data-i18n="formEmail">البريد الإلكتروني (اختياري)</label>
+                        <input type="email" id="modal-email" class="form-control" placeholder="name@domain.com">
+                        <span class="field-error" id="err-modal-email"></span>
+                    </div>
+                    
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="modal-branch" data-i18n="formBranch">فرع المطعم المفضل *</label>
+                            <select id="modal-branch" class="form-control" required>
+                                <option value="" disabled selected data-i18n="formSelectBranch">-- اختر الفرع --</option>
+                                <option value="Riyadh - Olaya" data-i18n="brRiyadh">الرياض - شارع العليا</option>
+                                <option value="Jeddah - Corniche" data-i18n="brJeddah">جدة - الكورنيش</option>
+                            </select>
+                            <span class="field-error" id="err-modal-branch"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="modal-city" data-i18n="formCityArea">المنطقة / الحي *</label>
+                            <input type="text" id="modal-city" class="form-control" placeholder="مثال: العليا، الحمراء" required>
+                            <span class="field-error" id="err-modal-city"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="modal-datetime" data-i18n="formDateTime">تاريخ ووقت الحجز *</label>
+                        <input type="datetime-local" id="modal-datetime" class="form-control" required>
+                        <span class="field-error" id="err-modal-datetime"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="modal-message" data-i18n="formMessage">طلبات خاصة / ملاحظات (اختياري)</label>
+                        <textarea id="modal-message" class="form-control" rows="2" placeholder="مثال: طاولة عائلية بجانب النافذة، كرسي أطفال..."></textarea>
+                    </div>
+                    
+                    <div id="modal-form-rate-error" class="rate-limit-error" style="display:none;"></div>
+                    
+                    <button type="submit" class="btn btn-accent btn-full" id="modal-submit-btn">
+                        <span data-i18n="formSubmitBtn">احجز طاولتك الآن</span>
+                    </button>
+                </form>
+                
+                <!-- Modal Success Box -->
+                <div id="modal-success-box" class="form-success-box" style="display: none;">
+                    <svg class="success-icon" viewBox="0 0 52 52">
+                        <circle cx="26" cy="26" r="25" fill="none"/>
+                        <path d="M14 27 l8 8 l16 -16" />
+                    </svg>
+                    <h3 data-i18n="successTitle">تم إرسال طلب الحجز بنجاح</h3>
+                    <p data-i18n="successDesc">سيتواصل معك فريق الحجز الهاتفي فوراً لتأكيد الحجز وتثبيته.</p>
+                    <a href="https://wa.me/966570078236?text=Hello%20Alhout%20for%20Seafood%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20booking%2Fcatering." target="_blank" class="btn btn-whatsapp btn-full" style="margin-top: 20px;">
+                        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="successWABtn">تأكيد سريع عبر واتساب</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Admin Dashboard Section (Rendered client-side via admin.js) -->
+    <div id="admin-dashboard-section" style="display: none;"></div>
+
+    <!-- Leaflet.js Mapping Library (CDN) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    
+    <!-- Supabase JS Library (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <!-- Core Application scripts -->
+    <script src="app.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
